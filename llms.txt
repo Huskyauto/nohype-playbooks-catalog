@@ -1,0 +1,16 @@
+# No Hype Playbooks
+
+> No Hype Playbooks are ready-made instruction packs for AI assistants. A buyer attaches a playbook to their AI assistant, answers a few questions, and gets the finished work back. Every playbook is a one-time purchase with a 14-day full refund. Published by Bob Washburn, AI-BUDDY LLC.
+
+## Catalog
+
+- [Full catalog (JSON)](https://raw.githubusercontent.com/Huskyauto/nohype-playbooks-catalog/main/catalog.json): stable id, title, plain description, price in USD, category, and live store URL for every playbook currently on sale. Metadata only; playbook files are delivered by the store after purchase.
+
+## Free skill
+
+- [Lower Your Internet or Cable Bill](https://github.com/Huskyauto/nohype-playbooks-catalog/tree/main/skills/lower-your-internet-or-cable-bill): a free Agent Skills format skill with the exact phone script for lowering an internet or cable bill on one call.
+
+## Store
+
+- [No Hype Playbooks website](https://nohypeplaybooks.com): the full store, free downloads, and the on-demand custom playbook service.
+- Support: hello@nohypeplaybooks.com

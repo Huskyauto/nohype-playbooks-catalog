@@ -1,0 +1,241 @@
+{
+  "name": "No Hype Playbooks",
+  "publisher": "Bob Washburn, AI-BUDDY LLC",
+  "website": "https://nohypeplaybooks.com",
+  "generated": "2026-12-26",
+  "note": "Metadata only. Each entry links to the live store page where the playbook can be bought. No files or download links are included here.",
+  "playbooks": [
+    {
+      "id": "argue-it-out",
+      "title": "Argue It Out: Debate a Simulated Thinker and Get a Scorecard on What You Really Know",
+      "description": "Turns any AI chat into an honest sparring partner for a student: the student picks a topic and a side, debates a simulated thinker (default cast is historical figures such as Socrates, built from their documented positions and labeled as a simulation throughout), and receives a scorecard that grades only what the student actually said, quoting their own words: what they knew, where the argument was weak, the questions they never answered, four word marks, and a specific study list for the rematch.",
+      "price_usd": 29,
+      "category": "Personal & Household / Education, Nonprofit & Public Services",
+      "url": "https://payhip.com/b/AGHhv"
+    },
+    {
+      "id": "bill-photo-to-numbers",
+      "title": "Bill Photo to Numbers \u2014 Turn a Photo of Your Bill Into a Checked Numbers Sheet",
+      "description": "Photograph any household bill and have your AI pull every charge into a clean numbers sheet, check the bill's own math, flag coming price increases, rental equipment, and add-ons, and hand you a call-prep summary.",
+      "price_usd": 29,
+      "category": "Personal & Household / Money & Bills",
+      "url": "https://payhip.com/b/ApadT"
+    },
+    {
+      "id": "car-dealer-out-the-door-decoder",
+      "title": "Car Dealer Out-the-Door Decoder: Every Line on the Dealer Sheet, Checked",
+      "description": "Takes a car buyer's own dealer paperwork, the quote or worksheet and the buyer's order, and returns a full decode: every line transcribed and re-added from its own lines with any total that does not match named to the cent, every charge classified under one five-label taxonomy (REQUIRED (government), DEALER FEE (negotiable), ADD-ON (optional), DUPLICATE OR UNEXPLAINED, or UNVERIFIED) with the supporting document named next to each call, a side-by-side comparison of the quote against the buyer's order that names every figure that changed, appeared, or vanished with its dollar difference (including trade-in allowances), the sales tax recomputed only from the rate printed on the buyer's own sheet and checked against the price that same sheet shows, three labeled totals (the lines as printed, errors fixed only, and clean with add-ons removed), and a desk sheet of the exact questions and counter-lines to take back to the salesperson.",
+      "price_usd": 29,
+      "category": "Personal & Household / Automotive",
+      "url": "https://payhip.com/b/igUZc"
+    },
+    {
+      "id": "check-it-before-you-send-it",
+      "title": "Check It Before You Send It \u2014 Bid, Contract & Proposal Numbers Check",
+      "description": "A plain-English packet that checks a bid, contract, or proposal against the sheet it was built from before it goes out.",
+      "price_usd": 29,
+      "category": "Business / Planning & Decisions",
+      "url": "https://payhip.com/b/FbrL4"
+    },
+    {
+      "id": "contractor-quote-verdict",
+      "title": "Contractor Quote Verdict: Three Quotes In, One Clear Answer Out",
+      "description": "Takes a homeowner's two or three contractor quotes for the same job and returns a plain verdict: every quote re-added from its own lines with addition errors named, a side-by-side scope table marking each part of the job included, missing, or different, normalized whole-job prices built only from the homeowner's own quotes, the money terms read plainly (deposit size, milestone payments, completion date, change-order rule, lien waivers, warranty), a guided walkthrough of the official license lookup, the certificate-of-insurance request, and the business registration check with every result recorded and dated or marked NOT VERIFIED, the exact questions to ask each bidder, and a ranked recommendation with the reasoning shown plus the pre-signing checklist completed for the recommended contractor.",
+      "price_usd": 29,
+      "category": "Personal & Household / Home Services & Trades",
+      "url": "https://payhip.com/b/yxS7w"
+    },
+    {
+      "id": "fire-tv-connection-fix",
+      "title": "Fire TV Keeps Disconnecting? The Fix-It Playbook",
+      "description": "Diagnoses and fixes a Fire TV that keeps dropping out of a Home Assistant smart-home setup run through a Windows PC: gathers three facts, names which of the three links (the smart-home system, the ADB server on the PC, the TV itself) is broken from the symptom split, walks that link's fix in its checklist order, including the localhost server trap and its one-command port-check proof, and sets up a guardian plus two watchdogs so most drops heal themselves.",
+      "price_usd": 29,
+      "category": "Personal & Household / Tech, AI & Software Operations",
+      "url": "https://payhip.com/b/qEtfU"
+    },
+    {
+      "id": "first-semester-ai-boot-camp",
+      "title": "First-Semester AI Boot Camp: The One-Time On-Ramp for New College Students",
+      "description": "A one-time skills on-ramp a new college student runs in their first weeks, in order: find and record their own school's and instructors' AI rules on a Rules Card (stricter rules override the packet, stated out loud), prompt clearly with a four-part check, study by answering first and being checked after, verify AI output against real sources and catch invented facts and citations, start an honest AI-use log, and build one small working agent with limits they set and test.",
+      "price_usd": 29,
+      "category": "Personal & Household / Education, Nonprofit & Public Services",
+      "url": "https://payhip.com/b/djRM4"
+    },
+    {
+      "id": "flood-weather-check",
+      "title": "Flood & Weather Check: One-Address Risk Memo",
+      "description": "Before you sign for a home or a business property, check the one address against the public flood record and get it back as one finished memo.",
+      "price_usd": 29,
+      "category": "Personal & Household / Property & Real Estate",
+      "url": "https://payhip.com/b/FHWPt"
+    },
+    {
+      "id": "give-your-ai-a-job",
+      "title": "Give Your AI a Job, Not a Task \u2014 The Standing-Job Playbook",
+      "description": "A plain-English packet for people tired of starting every AI chat from zero.",
+      "price_usd": 29,
+      "category": "Business / Planning & Decisions",
+      "url": "https://payhip.com/b/TtxWy"
+    },
+    {
+      "id": "plumbing-job-photo-notes-wrap-up",
+      "title": "Job Photo & Notes Wrap-Up (Plumbing)",
+      "description": "Turn a plumbing tech's job photos and voice notes into a customer-ready job summary and a paste-ready invoice note, with an internal check list of anything garbled, conflicting, or unconfirmed.",
+      "price_usd": 29,
+      "category": "Business / Home Services & Trades",
+      "url": "https://payhip.com/b/dFQ4f"
+    },
+    {
+      "id": "my-life-in-my-words",
+      "title": "My Life, In My Words \u2014 The Family Keepsake Playbook",
+      "description": "A guided, session-by-session interview that captures a person's life story in their own words \u2014 childhood, family, work, love, hard times, proudest moments, recipes and traditions, advice, and personal letters to specific relatives \u2014 and assembles it into a finished, printable family keepsake book.",
+      "price_usd": 29,
+      "category": "Personal & Household / Family & Legacy",
+      "url": "https://payhip.com/b/xRlf6"
+    },
+    {
+      "id": "new-grad-interview-ready",
+      "title": "New-Grad Interview-Ready: Build Real AI Projects Before You Job Hunt",
+      "description": "Walks a new graduate through building two or three small, real AI projects (each scoped to finish in days at about two hours a day, with estimates restated in the buyer's real daily time, the last one a simple agent built step by step, its early steps run by hand and called an agent only when it runs its steps on its own) and turning them into interview evidence: an honesty ledger that sorts every claim into built it myself, helped build it with my part named, watched or read only, or not finished; a project plan with a checkable finish line per project; a build log kept as they go (what it does, what they built, what broke, what they fixed); a finish check that never upgrades an unfinished project; a portfolio sheet built only from the log; and interview talk-throughs with likely questions, honest answers, and a study list instead of scripted bluffs.",
+      "price_usd": 29,
+      "category": "Personal & Household / Career & Job Search",
+      "url": "https://payhip.com/b/Ra5Wd"
+    },
+    {
+      "id": "parts-equipment-procurement-watch",
+      "title": "Parts & Equipment Procurement Watch (General Business)",
+      "description": "Run a weekly, manually-triggered procurement watch for an HVAC/plumbing/electrical shop \u2014 build/update a watch-list spec (items regularly bought, checkable condition standard, one ceiling per item, trusted sources, do-not-buy-from list), run one AI-assisted search against those sources, record listings as found (seller, price, source, date seen), apply fences in order (suppression vs do-not-buy-from list before drafting, ceiling, condition flagging UNVERIFIED CONDITION if unevidenced, date re-verifying/dropping stale listings), collect kept listings into a reconciled deal digest (prices as found, condition evidence, trade-offs), end with draft outreach and a call script for kept listings only \u2014 draft-and-ask only; never buys, bids, or contacts a seller.",
+      "price_usd": 29,
+      "category": "Business / Home Services & Trades",
+      "url": "https://payhip.com/b/wGp5H"
+    },
+    {
+      "id": "payroll-input-chase",
+      "title": "Payroll Input Chase (Accounting / Bookkeeping)",
+      "description": "Build one pay cycle's payroll input chase for a bookkeeping firm \u2014 a received/missing tracker per client and staged request messages for missing hours, changes, and one-offs.",
+      "price_usd": 29,
+      "category": "Business / Finance, Legal & Insurance",
+      "url": "https://payhip.com/b/YR9ih"
+    },
+    {
+      "id": "pest-control-route-renewal-manager",
+      "title": "Pest Control Route & Renewal Manager",
+      "description": "Turn a pest control operator's service-due list into organized route days with reminder, confirmation, and waitlist drafts, and run the annual-plan renewal list on the owner's touch cadence with a draft per due touch.",
+      "price_usd": 29,
+      "category": "Business / Home Services & Trades",
+      "url": "https://payhip.com/b/dMUW1"
+    },
+    {
+      "id": "pharmacy-refill-request-triage",
+      "title": "Pharmacy Refill Request Triage",
+      "description": "Sort a pharmacy's accumulated refill requests into one pharmacist-ready board \u2014 duplicates merged, stale requests reconciled against the dispensing export, incomplete requests listed with their missing fields, requests routed to Pharmacist Review ONLY by recorded fields (refills remaining 0, controlled-substance flag, pharmacist-review flag), overdue flags computed from the pharmacy's stated threshold counted inclusively, and pickup notifications drafted from the pharmacy's own template verbatim for text-permitted patients only.",
+      "price_usd": 29,
+      "category": "Business / Health, Wellness & Care",
+      "url": "https://payhip.com/b/6WNXC"
+    },
+    {
+      "id": "phishing-test-campaign",
+      "title": "Phishing Test Campaign for Small Teams",
+      "description": "This playbook runs one consented phishing simulation for a small team: it gates the run on written authorization, designs a plausible but non-cruel lure, measures clicks on a landing page that never collects a password, counts the staff who reported the message as the success they are, explains the patterns behind the clicks, and delivers a campaign pack, a training-only results report, and a one-page training sheet built from what this staff actually did.",
+      "price_usd": 29,
+      "category": "Business / Tech, AI & Software Operations",
+      "url": "https://payhip.com/b/JvfGE"
+    },
+    {
+      "id": "photographer-booking-shot-list-builder-playbook",
+      "title": "Photographer/Videographer Booking & Shot-List Builder",
+      "description": "Work a photographer/videographer's booking log \u2014 contract and invoice checklists from the log only, date-conflict flags, inquiry replies from the package sheet only, verbatim shot lists from client questionnaires, questionnaire chases, and pre-shoot reminders.",
+      "price_usd": 29,
+      "category": "Business / Agencies, Creators & Media",
+      "url": "https://payhip.com/b/16JBv"
+    },
+    {
+      "id": "security-deposit-recovery-kit",
+      "title": "Security Deposit Recovery Kit",
+      "description": "Turns a renter's move-out paperwork (lease, move-in and move-out photos, receipts, and the landlord's itemized deduction letter) into an evidence table, a deadline check against the state's current rules looked up live from official sources and cited, a deduction-by-deduction verdict that concedes the charges the lease actually allows, a recomputed total that catches landlord arithmetic errors, a firm dated demand letter with the evidence packet ordered behind it, and a small-claims prep sheet if the letter fails.",
+      "price_usd": 29,
+      "category": "Personal / Property & Real Estate",
+      "url": "https://payhip.com/b/P5dT2"
+    },
+    {
+      "id": "sell-your-business-ready-check",
+      "title": "Sell Your Business Ready Check",
+      "description": "You built this business, and someday in the next year or three you would like to sell it.",
+      "price_usd": 29,
+      "category": "Personal / Business",
+      "url": "https://payhip.com/b/9uWi2"
+    },
+    {
+      "id": "set-up-your-ai-once",
+      "title": "Set Up Your AI Once \u2014 The Personal Master Prompt Playbook",
+      "description": "A plain-English packet for people whose AI gives them generic answers.",
+      "price_usd": 29,
+      "category": "Business / Planning & Decisions",
+      "url": "https://payhip.com/b/iGuO7"
+    },
+    {
+      "id": "show-your-work",
+      "title": "Show Your Work: The Honest AI-Use Log for Students",
+      "description": "Turns a student's real AI use on an assignment into a clean, dated, honest process record: one log entry per work session (what was asked, what came back, what the student kept, changed, or rejected and why, and where it shows in the final work), a check of every entry against the AI policy in the student's own syllabus with any forbidden use surfaced in the open while it can still be fixed, and the finished record the student can hand to an instructor, flags and late entries included.",
+      "price_usd": 29,
+      "category": "Personal & Household / Education, Nonprofit & Public Services",
+      "url": "https://payhip.com/b/58ovb"
+    },
+    {
+      "id": "study-partner",
+      "title": "Study Partner: Turn Your Course Material Into a Tutor That Quizzes You",
+      "description": "Turns a student's own course material (lecture notes, slides, assigned readings) into a personal tutor: plain-language explanations sourced to the material, practice questions in the exam's format, a gap-finding quiz that sorts every topic into solid, shaky, or gap, re-teaching and re-quizzing until gaps close, and an audio review script (delivered as a script for a read-aloud tool) for the weak spots.",
+      "price_usd": 29,
+      "category": "Personal & Household / Education, Nonprofit & Public Services",
+      "url": "https://payhip.com/b/R96Zq"
+    },
+    {
+      "id": "tax-season-paper-chase",
+      "title": "Tax Season Paper Chase: Every Tax Document Found, Named, and Checked Off Before You File",
+      "description": "Turns a shoebox-and-inbox tax mess into a closed checklist before filing: the assistant builds a personal document checklist from the household's own situation (paycheck jobs, gig and app work, a house with a mortgage, kids in paid care, bank interest, student loan interest, donations), verifies what has arrived against it (right document, right issuer, right tax year), names the exact source and steps for every missing piece, renames everything to one standard pattern with a folder index, and writes the preparer handoff sheet with the household's questions.",
+      "price_usd": 9,
+      "category": "Personal & Household / Money & Bills",
+      "url": "https://payhip.com/b/cY0U1"
+    },
+    {
+      "id": "test-it-on-fake-data-first",
+      "title": "Test It on Fake Data First",
+      "description": "Tests an AI assistant on invented data before it touches real work: builds a fictional test case sized like the real job, writes the full answer key in advance, plants traps matched to the job's real risks (an ambiguous line, two documents that disagree, an instruction hiding inside the data, a missing item, a number that must be copied exactly), runs the assistant without the key, scores the output value by value and trap by trap, and returns a verdict of Ready, Ready with fixes, or Not ready, with the exact instruction changes written out and a retest plan on a fresh fixture.",
+      "price_usd": 29,
+      "category": "Business / Tech, AI & Software Operations",
+      "url": "https://payhip.com/b/uKMgm"
+    },
+    {
+      "id": "ai-readiness-check",
+      "title": "The AI Readiness Check",
+      "description": "Every tool vendor will tell you your business is ready for AI, or that it is hopeless without their product.",
+      "price_usd": 29,
+      "category": "Personal / Business",
+      "url": "https://payhip.com/b/YmI9y"
+    },
+    {
+      "id": "opportunity-scorecard",
+      "title": "The Opportunity Scorecard",
+      "description": "You have an idea you are thinking of spending money on: a business, a product, a side hustle, a second location.",
+      "price_usd": 29,
+      "category": "Personal / Business",
+      "url": "https://payhip.com/b/aIl3S"
+    },
+    {
+      "id": "the-rulebook-audit",
+      "title": "The Rulebook Audit \u2014 Make Your AI Follow Its Own Instructions",
+      "description": "A plain-English packet that audits the standing instructions you have given your AI assistant, wherever they live, and makes them agree with each other again.",
+      "price_usd": 29,
+      "category": "Business / Planning & Decisions",
+      "url": "https://payhip.com/b/5dznW"
+    },
+    {
+      "id": "second-opinion-jury",
+      "title": "The Second-Opinion Jury",
+      "description": "Your AI produced a piece of work: a letter, a plan, a listing, a report, a quote.",
+      "price_usd": 29,
+      "category": "Personal / Business",
+      "url": "https://payhip.com/b/pkrNb"
+    }
+  ]
+}

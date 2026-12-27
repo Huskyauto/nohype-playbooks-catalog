@@ -1,241 +1,1528 @@
 {
-  "name": "No Hype Playbooks",
-  "publisher": "Bob Washburn, AI-BUDDY LLC",
-  "website": "https://nohypeplaybooks.com",
-  "generated": "2026-12-26",
-  "note": "Metadata only. Each entry links to the live store page where the playbook can be bought. No files or download links are included here.",
-  "playbooks": [
+  "store": "No Hype Playbooks",
+  "url": "https://nohypeplaybooks.com/catalog",
+  "playbooks": "200+",
+  "priceTiers": "Free / $9 / $29 / $39-$49",
+  "groups": [
     {
-      "id": "argue-it-out",
-      "title": "Argue It Out: Debate a Simulated Thinker and Get a Scorecard on What You Really Know",
-      "description": "Turns any AI chat into an honest sparring partner for a student: the student picks a topic and a side, debates a simulated thinker (default cast is historical figures such as Socrates, built from their documented positions and labeled as a simulation throughout), and receives a scorecard that grades only what the student actually said, quoting their own words: what they knew, where the argument was weak, the questions they never answered, four word marks, and a specific study list for the rematch.",
-      "price_usd": 29,
-      "category": "Personal & Household / Education, Nonprofit & Public Services",
-      "url": "https://payhip.com/b/AGHhv"
+      "name": "Business",
+      "items": [
+        {
+          "title": "Test It on Fake Data First",
+          "description": "Tries a new AI job on made-up data before real data goes in.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/uKMgm"
+        },
+        {
+          "title": "Job Photo & Notes Wrap-Up (Plumbing)",
+          "description": "Wraps up a plumbing job's photos and notes into a clear record.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/dFQ4f"
+        },
+        {
+          "title": "Photographer/Videographer Booking & Shot-List Builder",
+          "description": "Builds booking details and shot lists for photo and video jobs.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/16JBv"
+        },
+        {
+          "title": "Phishing Test Campaign for Small Teams",
+          "description": "Plans a phishing awareness test for a small team.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/JvfGE"
+        },
+        {
+          "title": "Pharmacy Refill Request Triage",
+          "description": "Sorts pharmacy refill requests so staff can handle them in order.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/6WNXC"
+        },
+        {
+          "title": "Pest Control Route & Renewal Manager",
+          "description": "Keeps pest control routes and service renewals organized.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/dMUW1"
+        },
+        {
+          "title": "Payroll Input Chase (Accounting / Bookkeeping)",
+          "description": "Chases the missing inputs needed before payroll can run.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/YR9ih"
+        },
+        {
+          "title": "Parts & Equipment Procurement Watch (General Business)",
+          "description": "Keeps watch on parts and equipment that are on order.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/wGp5H"
+        },
+        {
+          "title": "The Research Playbook",
+          "description": "Runs a research question through a set method and writes up findings.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Xltpv"
+        },
+        {
+          "title": "The Second-Opinion Jury",
+          "description": "Gets second opinions on a draft or decision before you act.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/pkrNb"
+        },
+        {
+          "title": "The Opportunity Scorecard",
+          "description": "Scores a business opportunity so you can compare it with others.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/aIl3S"
+        },
+        {
+          "title": "Sell Your Business Ready Check",
+          "description": "Checks how ready your business is to be offered for sale.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/9uWi2"
+        },
+        {
+          "title": "The AI Readiness Check",
+          "description": "Checks how ready your business is to start using AI.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/YmI9y"
+        },
+        {
+          "title": "Missed-Call Recovery & Emergency Triage Follow-Up (Plumbing)",
+          "description": "Sorts missed plumbing calls, flags emergencies and lines up follow-ups.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/pgymu"
+        },
+        {
+          "title": "Paper Archive Rescue (General Business)",
+          "description": "Turns a paper archive into organized, findable records.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/gVIK4"
+        },
+        {
+          "title": "Painting Estimate Follow-Up & Job Scheduling",
+          "description": "Follows up on painting estimates and lines up job dates.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/BScuE"
+        },
+        {
+          "title": "Package Your Know-How as an Agent Skill (General Business)",
+          "description": "Packages something you know how to do as a skill an AI agent can use.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/aNGMl"
+        },
+        {
+          "title": "One-Word Sick-Day Handoff",
+          "description": "Writes a one-word sick day into a clear handoff for your team.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/7SMHZ"
+        },
+        {
+          "title": "One-Page AI Use Policy (General Business)",
+          "description": "Writes a one-page policy for how your business uses AI.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/6zNLV"
+        },
+        {
+          "title": "Volunteer Schedule & Reminder Manager",
+          "description": "Builds volunteer schedules and drafts reminders.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/MoJGY"
+        },
+        {
+          "title": "Grant Deadline & Reporting Tracker",
+          "description": "Tracks grant deadlines and reports that are due.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Y30D1"
+        },
+        {
+          "title": "Compaction Recovery Protocol",
+          "description": "Helps an AI agent recover its place after its memory is compacted.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/ihqfG"
+        },
+        {
+          "title": "Event Registration & Headcount Planner",
+          "description": "Tracks event registrations and headcount.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/ZE8VX"
+        },
+        {
+          "title": "Donation Thank-You & Year-End Letter Run",
+          "description": "Drafts donation thank-you notes and year-end letters.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Kvyio"
+        },
+        {
+          "title": "Multilingual Front-Desk Phrase Test (General Business)",
+          "description": "Tests front-desk phrases in more than one language.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/6HyZP"
+        },
+        {
+          "title": "MSP Ticket Triage & Client Updates (IT Services / MSP)",
+          "description": "Sorts IT support tickets and drafts client updates.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Y5e6q"
+        },
+        {
+          "title": "Moving Company Quote & Move-Day Coordinator",
+          "description": "Organizes moving quotes and move-day details.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/f2eaP"
+        },
+        {
+          "title": "Mortgage Loan Document Checklist Chase (Mortgage)",
+          "description": "Chases the documents still missing from a mortgage loan file.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/5lFOc"
+        },
+        {
+          "title": "Model Pin & Retirement Check (General Business)",
+          "description": "Checks which AI models your work depends on and when they retire.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/0crkN"
+        },
+        {
+          "title": "Messy Order to Clean Order Draft (General Business)",
+          "description": "Turns a messy order into a clean order draft.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/GuR0s"
+        },
+        {
+          "title": "Loan File Completeness Sweep (Banking / Credit-Union Lending Operations)",
+          "description": "Sweeps loan files for missing items.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/iscPl"
+        },
+        {
+          "title": "License & CE Renewal Tracker (General Business)",
+          "description": "Tracks license renewals and continuing education.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/xsCzO"
+        },
+        {
+          "title": "Engagement Letter & Retainer Tracker (Legal Office Admin)",
+          "description": "Tracks engagement letters and retainers for a law office.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/LIe2k"
+        },
+        {
+          "title": "Deadline Docket Sweep (Legal Office Admin)",
+          "description": "Sweeps a law office docket for upcoming deadlines.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/yD35i"
+        },
+        {
+          "title": "Client Status Update Drafter (Legal Office Admin)",
+          "description": "Drafts client status updates for a law office to review.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/2pHfs"
+        },
+        {
+          "title": "Client Intake & Conflict-Check Prep (Legal Office Admin)",
+          "description": "Prepares new client intake details and a conflict check for a law office.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/KaVMs"
+        },
+        {
+          "title": "Knowledge Capture Interview: Owner Handover Manual (General Business)",
+          "description": "Interviews an owner and turns what they know into a handover manual.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/I7cEU"
+        },
+        {
+          "title": "Real Estate Investor Tenant Inquiry Screener",
+          "description": "Screens rental inquiries against your stated criteria.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/8EMj1"
+        },
+        {
+          "title": "Insurance Renewal & Document Chase (Insurance)",
+          "description": "Chases insurance renewals and the documents they need.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/TMDev"
+        },
+        {
+          "title": "The Rulebook Audit: Make Your AI Follow Its Own Instructions",
+          "description": "Finds where your AI instructions disagree and helps you fix them.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/5dznW"
+        },
+        {
+          "title": "Inbox-to-Action Triage",
+          "description": "Sorts an inbox into the actions that need doing.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/DBvJX"
+        },
+        {
+          "title": "Hype-to-Physics Check (General Business)",
+          "description": "Checks a big claim against what is physically possible.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Duica"
+        },
+        {
+          "title": "Hotel/B&B Guest Message & Review Manager",
+          "description": "Drafts guest messages and review replies for a hotel or B&B.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/YJV1w"
+        },
+        {
+          "title": "Home-Care Visit Schedule & Family Update",
+          "description": "Keeps home-care visit schedules and family updates organized.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/yuJtW"
+        },
+        {
+          "title": "HOA Violation & ARC Request Tracker",
+          "description": "Tracks HOA violations and architectural review requests.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/BQ9Jy"
+        },
+        {
+          "title": "Utility Billing Inquiry Response",
+          "description": "Drafts replies to utility billing questions.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/J4ES0"
+        },
+        {
+          "title": "Public Records Request Intake & Response Tracker",
+          "description": "Logs public records requests and tracks each response.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/FJgWE"
+        },
+        {
+          "title": "Permit Application Completeness Check",
+          "description": "Checks a permit application for missing pieces.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/SP3IB"
+        },
+        {
+          "title": "Check It Before You Send It: Bid, Contract & Proposal Numbers Check",
+          "description": "Checks the numbers in a bid, contract or proposal before you send it.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/FbrL4"
+        },
+        {
+          "title": "Parks & Rec Registration and Waitlist Manager",
+          "description": "Manages parks and recreation sign-ups and waitlists.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/5iYMS"
+        },
+        {
+          "title": "Council/Board Meeting Minutes → Action Items",
+          "description": "Turns meeting minutes into a list of action items.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/2OSKZ"
+        },
+        {
+          "title": "Garage Door Service Intake & Emergency Triage",
+          "description": "Takes garage door service calls and sorts the emergencies.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/wd4I8"
+        },
+        {
+          "title": "Funeral Home Arrangement Document Checklist",
+          "description": "Checks off the documents a funeral arrangement needs.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/WXtul"
+        },
+        {
+          "title": "Food Truck Booking & Event Request Manager",
+          "description": "Manages food truck bookings and event requests.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/elz3u"
+        },
+        {
+          "title": "Florist Order Intake & Delivery Coordinator",
+          "description": "Takes florist orders and coordinates deliveries.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/QOCSy"
+        },
+        {
+          "title": "Flooring Measure → Quote → Install Scheduler",
+          "description": "Moves a flooring job from measurement to quote to install date.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/bm2qr"
+        },
+        {
+          "title": "Feedback-Principles Compiler (General Business)",
+          "description": "Collects your feedback into written principles to work from.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/jqVLi"
+        },
+        {
+          "title": "Estimate Approval Chase (Auto Repair)",
+          "description": "Follows up on auto repair estimates waiting for approval.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/ylj0i"
+        },
+        {
+          "title": "Permit & Inspection Tracker (Electrical)",
+          "description": "Tracks electrical permits and inspections.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/lROrT"
+        },
+        {
+          "title": "Service-Call Intake & Quote Follow-Up (Electrical)",
+          "description": "Takes electrical service calls and follows up on quotes.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/w2rzC"
+        },
+        {
+          "title": "Substitute Teacher Request & Coverage Tracker",
+          "description": "Tracks substitute teacher requests and coverage.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/yDkXZ"
+        },
+        {
+          "title": "Parent Inquiry Triage & Draft Responses",
+          "description": "Sorts parent inquiries and drafts replies.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/kDm0u"
+        },
+        {
+          "title": "Field Trip Permission & Roster Builder",
+          "description": "Builds field trip permission records and rosters.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/E21CI"
+        },
+        {
+          "title": "Enrollment Packet Completeness Check",
+          "description": "Checks enrollment packets for missing items.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/THzq5"
+        },
+        {
+          "title": "DJ/Entertainer Booking & Event-Day Run Sheet",
+          "description": "Manages DJ bookings and builds the event-day run sheet.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/yd16Q"
+        },
+        {
+          "title": "Give Your AI a Job, Not a Task: The Standing-Job Playbook",
+          "description": "Turns a one-off AI task into a standing job your AI repeats.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/TtxWy"
+        },
+        {
+          "title": "New-Patient Intake Packet Check (Dental & Medical Office Admin)",
+          "description": "Checks new patient intake packets for missing items.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/dTtIZ"
+        },
+        {
+          "title": "Insurance Verification Prep Sheet (Dental & Medical Office Admin)",
+          "description": "Prepares an insurance verification sheet for a dental or medical office.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Px7ju"
+        },
+        {
+          "title": "Appointment Confirmation & No-Show Rescue (Dental & Medical Office Admin)",
+          "description": "Confirms appointments and follows up on no-shows for a dental or medical office.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/OWJsy"
+        },
+        {
+          "title": "Decision Log & Direction Check (General Business)",
+          "description": "Logs decisions and checks that work still points the right way.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/HrAOs"
+        },
+        {
+          "title": "Customer Service Reply Drafter",
+          "description": "Drafts customer service replies for you to review.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/AZXm0"
+        },
+        {
+          "title": "Customer Onboarding Paperwork Pack (General)",
+          "description": "Puts together an onboarding paperwork pack for new customers.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/enCf9"
+        },
+        {
+          "title": "Course Creator Student Support Triage",
+          "description": "Sorts questions from online course students.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/jDJrO"
+        },
+        {
+          "title": "Contract-to-Billing Setup Draft (Accounting)",
+          "description": "Drafts a billing setup from a signed contract.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/H1QtM"
+        },
+        {
+          "title": "CMMC Level 1 Evidence Pack Builder",
+          "description": "Builds an evidence pack for CMMC Level 1.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/NWqKl"
+        },
+        {
+          "title": "Therapy/Clinic Intake Packet Check",
+          "description": "Checks therapy and clinic intake packets for missing items.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/sI87o"
+        },
+        {
+          "title": "Client Onboarding Paperwork Pack (Accounting / Bookkeeping)",
+          "description": "Puts together client onboarding paperwork for a bookkeeping practice.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/kzyA9"
+        },
+        {
+          "title": "Cleaning Service Booking & Recurring Schedule Manager",
+          "description": "Manages cleaning bookings and repeat schedules.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/iXl6J"
+        },
+        {
+          "title": "Childcare Center Inquiry, Tour & Waitlist Manager",
+          "description": "Tracks childcare inquiries, tours and the waitlist.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/piB0W"
+        },
+        {
+          "title": "Business Health Baseline Scan & Re-Scan Diff (General Business)",
+          "description": "Takes a baseline of business health and compares it on the next scan.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Cnc9m"
+        },
+        {
+          "title": "BSA/AML Alert Prep Pack (Banking / Credit-Union BSA Department)",
+          "description": "Prepares alert review packets for a bank or credit union BSA team.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/KVz0U"
+        },
+        {
+          "title": "Branch Opening/Closing Checklist Runner (Banking / Credit-Union Branch Operation",
+          "description": "Runs branch opening and closing checklists.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/i4y3x"
+        },
+        {
+          "title": "Bookkeeping Client Document Chase (Standalone)",
+          "description": "Chases the documents a bookkeeper still needs from clients.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/B2JHT"
+        },
+        {
+          "title": "Bar/Brewery Event Booking & Band Follow-Up",
+          "description": "Manages bar and brewery event bookings and band follow-ups.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/LKGOX"
+        },
+        {
+          "title": "New-Account Document Packet Check (Banking / Credit-Union Back Office)",
+          "description": "Checks new account document packets for missing items.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/M8UCk"
+        },
+        {
+          "title": "Bakery Custom-Order Intake & Pickup Tracker",
+          "description": "Takes custom bakery orders and tracks pickups.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/dJ7Na"
+        },
+        {
+          "title": "Auto Body Estimate & Insurance-Paperwork Tracker",
+          "description": "Tracks auto body estimates and insurance paperwork.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/AIK9m"
+        },
+        {
+          "title": "Appointment No-Show & Reminder Run (Auto Repair)",
+          "description": "Reminds auto repair customers and follows up on no-shows.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Iltoh"
+        },
+        {
+          "title": "App Review Rejection Rescue (General Business)",
+          "description": "Works through why an app was rejected in review and how to resubmit.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/61CEx"
+        },
+        {
+          "title": "Turn Your API Into Agent Tools (General Business)",
+          "description": "Turns your API into tools an AI agent can use.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/PzugN"
+        },
+        {
+          "title": "AI Review-Load Check (General Business)",
+          "description": "Checks whether people can keep up with reviewing AI output.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/5hZsX"
+        },
+        {
+          "title": "AI OS in a Weekend (General Business)",
+          "description": "Sets up a working AI system for your business over a weekend.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/zT07k"
+        },
+        {
+          "title": "AI Model Cost & Routing Audit (General Business)",
+          "description": "Reviews what you spend on AI models and which jobs go where.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/fqGO6"
+        },
+        {
+          "title": "AI Data-Flow Privacy Inventory (General Business)",
+          "description": "Lists where your data goes when your business uses AI.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Yx2jt"
+        },
+        {
+          "title": "Equipment Rental Reservation & Return Manager",
+          "description": "Manages equipment rental reservations and returns.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/jC2mB"
+        },
+        {
+          "title": "Agent Rule-Drift Check (General Business)",
+          "description": "Checks whether an AI agent has drifted from its rules.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/p54UB"
+        },
+        {
+          "title": "AI Agent Permission & Spending-Limits Audit (General Business)",
+          "description": "Reviews what your AI agents are allowed to do and spend.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/sPhEl"
+        },
+        {
+          "title": "Agent Harness Audit (General Business)",
+          "description": "Reviews the setup that surrounds your AI agent.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/tq1bY"
+        },
+        {
+          "title": "Agent Booking Guard (Restaurants & Bookable Businesses)",
+          "description": "Checks how your booking process handles AI agents.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/tszqw"
+        },
+        {
+          "title": "Aftercare Message Sequences for Clinics & Studios (General Business)",
+          "description": "Drafts aftercare message sequences for clinics and studios.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/N1n9S"
+        },
+        {
+          "title": "Financial Advisor Meeting Prep & Follow-Up",
+          "description": "Prepares meeting notes and follow-ups for a financial advisor.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/yanAZ"
+        },
+        {
+          "title": "Month-End Close Prep: Document Chase & Reconciliation Prep (Accounting / Bookkeeping)",
+          "description": "Gathers documents and reconciliation items before month-end close.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/DnceX"
+        },
+        {
+          "title": "The Decision Memo: Ranked, Evidence-Checked Decision Memo",
+          "description": "Ranks your options and checks the evidence behind a decision.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/WSIHp"
+        },
+        {
+          "title": "Made in USA Proof Packet: Origin Claim Substantiation Check",
+          "description": "Checks the support behind a Made in USA claim.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Ss3fF"
+        },
+        {
+          "title": "Rehearse the Hard Conversation: Firing & Feedback Prep Pack",
+          "description": "Prepares you for a firing or feedback conversation.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/GYn4O"
+        },
+        {
+          "title": "HR Document Risk Review",
+          "description": "Reviews an HR document for wording and process risks.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/hLGRl"
+        },
+        {
+          "title": "Supplier Safety Rap Sheet: Food Supplier Violation Check",
+          "description": "Looks up a food supplier's violation record.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/R6nkJ"
+        },
+        {
+          "title": "Bookkeeping Error Radar: Miscoded Entry Check",
+          "description": "Finds bookkeeping entries that look miscoded.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/AQ82d"
+        },
+        {
+          "title": "Is the Profit Real?: Small-Business Buyer Profit Check",
+          "description": "Checks whether a business's reported profit holds up before you buy.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/B2bkh"
+        },
+        {
+          "title": "Fix It First: Guest-Review Renovation List",
+          "description": "Turns guest reviews into a list of what to renovate first.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/fAvaF"
+        },
+        {
+          "title": "Follow-Up Chase Board: a Prioritized, Draft-Only Board for Ordinary Business Follow-Ups",
+          "description": "Puts ordinary business follow-ups on one prioritized board.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/XVqg8"
+        },
+        {
+          "title": "Maintenance-Agreement Renewal Chase (HVAC): Your Plan Roster as a Renewal Chase Sheet, Banded by Days to Expiry",
+          "description": "Lists HVAC maintenance plans by days left so renewals get chased.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/JVM2X"
+        },
+        {
+          "title": "Invoice & Quote Follow-Up Chase (HVAC): Every Unpaid Invoice and Open Quote, Worked on a Fixed Cadence",
+          "description": "Chases unpaid HVAC invoices and open quotes on a set schedule.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/f21Aj"
+        },
+        {
+          "title": "Prove It Before You Ship It: The Simulation Proof Engine for AI Playbooks",
+          "description": "Tests an AI playbook by simulation before you release it.",
+          "price": 49,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/ENtxC"
+        },
+        {
+          "title": "Spec-to-Ticket Queue Builder",
+          "description": "Turns a spec into an ordered queue of development tickets.",
+          "price": 49,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/sIzwd"
+        },
+        {
+          "title": "Returns Desk Runbook for Online Sellers (E-Commerce)",
+          "description": "Writes a returns desk procedure for online sellers.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/g4eWN"
+        },
+        {
+          "title": "Marketplace Refund Chaser for Online Sellers (General Business)",
+          "description": "Tracks and follows up on marketplace refunds owed to online sellers.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/paVA7"
+        },
+        {
+          "title": "Subcontractor Paperwork Watchdog (General Business)",
+          "description": "Watches subcontractor paperwork for gaps and expirations.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/RLhDO"
+        },
+        {
+          "title": "Rebate Stack Finder for Contractors (HVAC)",
+          "description": "Finds rebates an HVAC job may qualify for.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/ai6Ds"
+        },
+        {
+          "title": "Polite Invoice Chaser: Payment Reminder Run (General Business)",
+          "description": "Drafts polite payment reminders for unpaid invoices.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/1jFtA"
+        },
+        {
+          "title": "AI Reliability Pack: Five AI Reliability Playbooks in One Download",
+          "description": "Five playbooks about AI reliability in one download.",
+          "price": 49,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/KHJ9z"
+        },
+        {
+          "title": "Get Paid Faster Pack: Two Receivables Playbooks in One Download",
+          "description": "Two playbooks for collecting money owed in one download.",
+          "price": 49,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/uKnrR"
+        },
+        {
+          "title": "Home Services Lead Recovery & Follow-Up Pack: Three Lead-Handling Playbooks in One Download",
+          "description": "Three playbooks for handling home service leads in one download.",
+          "price": 39,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/5JSMH"
+        },
+        {
+          "title": "AI Safety & Trust Starter Pack: Five AI Pre-Flight Playbooks in One Download",
+          "description": "Five playbooks to check AI safety before you rely on it, in one download.",
+          "price": 49,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/RAy2p"
+        },
+        {
+          "title": "Trades Back-Office Pack: Four Trades Paperwork Playbooks in One Download",
+          "description": "Four trades paperwork playbooks in one download.",
+          "price": 49,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Kzhp3"
+        },
+        {
+          "title": "HVAC Playbook Pack: Six HVAC Playbooks in One Download",
+          "description": "Six HVAC playbooks in one download.",
+          "price": 49,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/REtxP"
+        },
+        {
+          "title": "Missed-Call Recovery & Dispatch Follow-Up (HVAC): Every Missed Call, Sorted, With the Callback Ready",
+          "description": "Sorts missed HVAC calls and gets each callback ready.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/dVvQ3"
+        },
+        {
+          "title": "Software Subscription Audit: A One-Page Report of What You're Actually Paying For",
+          "description": "Shows on one page what you are paying for in software subscriptions.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/nYuQO"
+        },
+        {
+          "title": "Proof-of-Work Client Report: Build the Client Report From the Photos and Records Your Crews Actually Sent",
+          "description": "Builds a client report from the photos and records your crews sent.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/CR4YM"
+        },
+        {
+          "title": "Dead-Lead Refund Desk: Audit What You Paid for Leads and Claim Back What the Rules Owe You",
+          "description": "Audits what you paid for leads and what you can claim back.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/OlMbi"
+        },
+        {
+          "title": "Meeting Notes to Actions: Turn Meeting Notes Into an Action Register (Free)",
+          "description": "Turns meeting notes into a list of actions.",
+          "price": 0,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/SnGIL"
+        },
+        {
+          "title": "Supplier Invoice Checker: Check Every Supplier Invoice Against the Prices You Agreed",
+          "description": "Checks supplier invoices against the prices you agreed.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/XWDfc"
+        }
+      ]
     },
     {
-      "id": "bill-photo-to-numbers",
-      "title": "Bill Photo to Numbers \u2014 Turn a Photo of Your Bill Into a Checked Numbers Sheet",
-      "description": "Photograph any household bill and have your AI pull every charge into a clean numbers sheet, check the bill's own math, flag coming price increases, rental equipment, and add-ons, and hand you a call-prep summary.",
-      "price_usd": 29,
-      "category": "Personal & Household / Money & Bills",
-      "url": "https://payhip.com/b/ApadT"
+      "name": "Personal",
+      "items": [
+        {
+          "title": "Caregiver Paperwork Organizer",
+          "description": "Organizes the paperwork involved in caring for someone.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/peStP"
+        },
+        {
+          "title": "Car Dealer Out-the-Door Decoder: Every Line on the Dealer Sheet, Checked",
+          "description": "Checks every line on a car dealer's out-the-door price sheet.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/igUZc"
+        },
+        {
+          "title": "Argue It Out",
+          "description": "Has your AI argue the other side so you can test your position.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/AGHhv"
+        },
+        {
+          "title": "Show Your Work",
+          "description": "Helps you show the work behind an answer or result.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/58ovb"
+        },
+        {
+          "title": "New-Grad Interview-Ready",
+          "description": "Helps a new graduate get ready for job interviews.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Ra5Wd"
+        },
+        {
+          "title": "First-Semester AI Boot Camp",
+          "description": "A starter course in using AI for your first semester.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/djRM4"
+        },
+        {
+          "title": "Tax Season Paper Chase: Every Tax Document Found, Named, and Checked Off Before You File",
+          "description": "Finds, names and checks off your tax documents before you file.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/cY0U1"
+        },
+        {
+          "title": "Security Deposit Recovery Kit",
+          "description": "Organizes what you need to ask for your security deposit back.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/P5dT2"
+        },
+        {
+          "title": "Fire TV Keeps Disconnecting? The Fix-It Playbook",
+          "description": "Works through why a Fire TV keeps dropping its connection.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/qEtfU"
+        },
+        {
+          "title": "Study Partner: Turn Your Course Material Into a Tutor That Quizzes You",
+          "description": "Turns your course material into a tutor that quizzes you.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/R96Zq"
+        },
+        {
+          "title": "Contractor Quote Verdict",
+          "description": "Compares contractor quotes and helps you reach a verdict.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/yxS7w"
+        },
+        {
+          "title": "Flood & Weather Check: One-Address Risk Memo",
+          "description": "Writes a one-address memo on flood and weather risk.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/FHWPt"
+        },
+        {
+          "title": "Morning Brief & Day Plan",
+          "description": "Builds a short morning brief and a plan for your day.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/d2t5W"
+        },
+        {
+          "title": "Built for You: A Playbook for Your Exact Problem",
+          "description": "Describe your exact problem and have a playbook built for it.",
+          "price": 49,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/PD03y"
+        },
+        {
+          "title": "Bill Photo to Numbers: Turn a Photo of Your Bill Into a Checked Numbers Sheet",
+          "description": "Turns a photo of your bill into a checked sheet of numbers.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/ApadT"
+        },
+        {
+          "title": "Job Search Application & Follow-Up Tracker",
+          "description": "Tracks job applications and the follow-ups you owe.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/UDsTQ"
+        },
+        {
+          "title": "Health Appointment Prep Sheet",
+          "description": "Builds a prep sheet to take to a health appointment.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Dgxre"
+        },
+        {
+          "title": "Your Bill Call, Planned For You: Done-For-You Call Plan + Playbook",
+          "description": "A done-for-you plan for your bill call, plus the playbook.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/oeJMD"
+        },
+        {
+          "title": "Check a Skill Before You Install It",
+          "description": "Checks an AI skill before you install it.",
+          "price": 0,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/2KhDz"
+        },
+        {
+          "title": "Family Logistics Coordinator",
+          "description": "Keeps family schedules, errands and pickups in order.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/VtE0Y"
+        },
+        {
+          "title": "Set Up Your AI Once: The Personal Master Prompt Playbook",
+          "description": "Sets up one personal master prompt your AI can work from.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/iGuO7"
+        },
+        {
+          "title": "Daily To-Do & Priority Planner",
+          "description": "Plans your to-dos by priority each day.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/lcs1q"
+        },
+        {
+          "title": "Never Lose Your Work to One AI: The Backup & Second-Opinion Playbook",
+          "description": "Backs up your AI work and gets a second opinion from another tool.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/EQ58W"
+        },
+        {
+          "title": "Contractor Safety Grade Check",
+          "description": "Checks a contractor's safety record before you hire.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/4z18O"
+        },
+        {
+          "title": "My Weight-Loss Journey: The Playbook",
+          "description": "Bob's own weight-loss system, written as a playbook.",
+          "price": 0,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/fKkPS"
+        },
+        {
+          "title": "AI Answer Trust Check (General Business)",
+          "description": "Checks whether an AI answer can be trusted.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/d3wy6"
+        },
+        {
+          "title": "The One-Page Gift Card Check: Free",
+          "description": "A free one-page check to run on a gift card.",
+          "price": 0,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/kyTtS"
+        },
+        {
+          "title": "Unwrapped a Gift Card? The 10-Minute Keep-Its-Value Check",
+          "description": "Checks how to keep the value on a gift card you received.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/lJRtw"
+        },
+        {
+          "title": "Will It Fit?: Furniture & Appliance Delivery Check",
+          "description": "Checks whether furniture or an appliance will fit before delivery.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/W0eK1"
+        },
+        {
+          "title": "Backyard Home Feasibility Check: ADU Report",
+          "description": "Checks whether a backyard home looks feasible on your lot.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/ketw9"
+        },
+        {
+          "title": "Clean Up Your Socials: Job-Seeker Self-Audit",
+          "description": "Reviews your own social media before an employer does.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/lA8Mu"
+        },
+        {
+          "title": "Gig Income Proof Packet",
+          "description": "Puts together proof of income from gig work.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/3nCwy"
+        },
+        {
+          "title": "POA Rejected?: Power of Attorney Fix Packet",
+          "description": "Organizes the fix when a power of attorney is turned down.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/4gjcq"
+        },
+        {
+          "title": "Denied Loan, Plan B: Reapplication Prep Pack",
+          "description": "Prepares a new application after a loan is denied.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/2y6sD"
+        },
+        {
+          "title": "DIY Wedding Coordinator: The 200-Decision Wedding Plan",
+          "description": "Walks through the decisions that go into planning a wedding.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/KOEa4"
+        },
+        {
+          "title": "Benefits You Earned at 65: The Unclaimed Benefits Finder",
+          "description": "Helps find benefits you may be able to claim at 65.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/f8LEu"
+        },
+        {
+          "title": "Social Security Paperwork Helper: Overpayment & Notice Pack",
+          "description": "Organizes Social Security notices and overpayment paperwork.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Hdx7a"
+        },
+        {
+          "title": "Insurance Denial Appeal",
+          "description": "Helps you organize the paperwork and write an appeal when an insurance claim is denied.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/B6oxU"
+        },
+        {
+          "title": "Insurance Lowball Fighter: Settlement Shortfall Rebuttal Pack",
+          "description": "Builds a response to an insurance settlement that falls short.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/e2790"
+        },
+        {
+          "title": "Totaled Car Payout Saver: Fight the Lowball Offer",
+          "description": "Prepares your case against a low offer on a totaled car.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/dOZM2"
+        },
+        {
+          "title": "10 Questions to Ask Your Parent Before It's Too Late (Free)",
+          "description": "Ten questions to ask a parent while you still can.",
+          "price": 0,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/42GaR"
+        },
+        {
+          "title": "My Life, In My Words: The Family Keepsake Playbook",
+          "description": "Turns a parent's own answers into a family keepsake book.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/xRlf6"
+        },
+        {
+          "title": "Medical Bill Error Check",
+          "description": "Checks a medical bill for errors.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/bhRKw"
+        },
+        {
+          "title": "Negotiate Your Bills Down",
+          "description": "Prepares you to ask for lower household bills.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/k4VdK"
+        },
+        {
+          "title": "Lower Your Internet or Cable Bill: The Exact Words to Say (Free)",
+          "description": "The exact words to say on a call about your internet or cable bill.",
+          "price": 0,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/L6ydt"
+        },
+        {
+          "title": "Playbook Builder: Turn One Job You Repeat Into a Playbook Your AI Runs Your Way",
+          "description": "Turns one job you repeat into a playbook your AI follows your way.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/iUs3c"
+        }
+      ]
     },
     {
-      "id": "car-dealer-out-the-door-decoder",
-      "title": "Car Dealer Out-the-Door Decoder: Every Line on the Dealer Sheet, Checked",
-      "description": "Takes a car buyer's own dealer paperwork, the quote or worksheet and the buyer's order, and returns a full decode: every line transcribed and re-added from its own lines with any total that does not match named to the cent, every charge classified under one five-label taxonomy (REQUIRED (government), DEALER FEE (negotiable), ADD-ON (optional), DUPLICATE OR UNEXPLAINED, or UNVERIFIED) with the supporting document named next to each call, a side-by-side comparison of the quote against the buyer's order that names every figure that changed, appeared, or vanished with its dollar difference (including trade-in allowances), the sales tax recomputed only from the rate printed on the buyer's own sheet and checked against the price that same sheet shows, three labeled totals (the lines as printed, errors fixed only, and clean with add-ons removed), and a desk sheet of the exact questions and counter-lines to take back to the salesperson.",
-      "price_usd": 29,
-      "category": "Personal & Household / Automotive",
-      "url": "https://payhip.com/b/igUZc"
-    },
-    {
-      "id": "check-it-before-you-send-it",
-      "title": "Check It Before You Send It \u2014 Bid, Contract & Proposal Numbers Check",
-      "description": "A plain-English packet that checks a bid, contract, or proposal against the sheet it was built from before it goes out.",
-      "price_usd": 29,
-      "category": "Business / Planning & Decisions",
-      "url": "https://payhip.com/b/FbrL4"
-    },
-    {
-      "id": "contractor-quote-verdict",
-      "title": "Contractor Quote Verdict: Three Quotes In, One Clear Answer Out",
-      "description": "Takes a homeowner's two or three contractor quotes for the same job and returns a plain verdict: every quote re-added from its own lines with addition errors named, a side-by-side scope table marking each part of the job included, missing, or different, normalized whole-job prices built only from the homeowner's own quotes, the money terms read plainly (deposit size, milestone payments, completion date, change-order rule, lien waivers, warranty), a guided walkthrough of the official license lookup, the certificate-of-insurance request, and the business registration check with every result recorded and dated or marked NOT VERIFIED, the exact questions to ask each bidder, and a ranked recommendation with the reasoning shown plus the pre-signing checklist completed for the recommended contractor.",
-      "price_usd": 29,
-      "category": "Personal & Household / Home Services & Trades",
-      "url": "https://payhip.com/b/yxS7w"
-    },
-    {
-      "id": "fire-tv-connection-fix",
-      "title": "Fire TV Keeps Disconnecting? The Fix-It Playbook",
-      "description": "Diagnoses and fixes a Fire TV that keeps dropping out of a Home Assistant smart-home setup run through a Windows PC: gathers three facts, names which of the three links (the smart-home system, the ADB server on the PC, the TV itself) is broken from the symptom split, walks that link's fix in its checklist order, including the localhost server trap and its one-command port-check proof, and sets up a guardian plus two watchdogs so most drops heal themselves.",
-      "price_usd": 29,
-      "category": "Personal & Household / Tech, AI & Software Operations",
-      "url": "https://payhip.com/b/qEtfU"
-    },
-    {
-      "id": "first-semester-ai-boot-camp",
-      "title": "First-Semester AI Boot Camp: The One-Time On-Ramp for New College Students",
-      "description": "A one-time skills on-ramp a new college student runs in their first weeks, in order: find and record their own school's and instructors' AI rules on a Rules Card (stricter rules override the packet, stated out loud), prompt clearly with a four-part check, study by answering first and being checked after, verify AI output against real sources and catch invented facts and citations, start an honest AI-use log, and build one small working agent with limits they set and test.",
-      "price_usd": 29,
-      "category": "Personal & Household / Education, Nonprofit & Public Services",
-      "url": "https://payhip.com/b/djRM4"
-    },
-    {
-      "id": "flood-weather-check",
-      "title": "Flood & Weather Check: One-Address Risk Memo",
-      "description": "Before you sign for a home or a business property, check the one address against the public flood record and get it back as one finished memo.",
-      "price_usd": 29,
-      "category": "Personal & Household / Property & Real Estate",
-      "url": "https://payhip.com/b/FHWPt"
-    },
-    {
-      "id": "give-your-ai-a-job",
-      "title": "Give Your AI a Job, Not a Task \u2014 The Standing-Job Playbook",
-      "description": "A plain-English packet for people tired of starting every AI chat from zero.",
-      "price_usd": 29,
-      "category": "Business / Planning & Decisions",
-      "url": "https://payhip.com/b/TtxWy"
-    },
-    {
-      "id": "plumbing-job-photo-notes-wrap-up",
-      "title": "Job Photo & Notes Wrap-Up (Plumbing)",
-      "description": "Turn a plumbing tech's job photos and voice notes into a customer-ready job summary and a paste-ready invoice note, with an internal check list of anything garbled, conflicting, or unconfirmed.",
-      "price_usd": 29,
-      "category": "Business / Home Services & Trades",
-      "url": "https://payhip.com/b/dFQ4f"
-    },
-    {
-      "id": "my-life-in-my-words",
-      "title": "My Life, In My Words \u2014 The Family Keepsake Playbook",
-      "description": "A guided, session-by-session interview that captures a person's life story in their own words \u2014 childhood, family, work, love, hard times, proudest moments, recipes and traditions, advice, and personal letters to specific relatives \u2014 and assembles it into a finished, printable family keepsake book.",
-      "price_usd": 29,
-      "category": "Personal & Household / Family & Legacy",
-      "url": "https://payhip.com/b/xRlf6"
-    },
-    {
-      "id": "new-grad-interview-ready",
-      "title": "New-Grad Interview-Ready: Build Real AI Projects Before You Job Hunt",
-      "description": "Walks a new graduate through building two or three small, real AI projects (each scoped to finish in days at about two hours a day, with estimates restated in the buyer's real daily time, the last one a simple agent built step by step, its early steps run by hand and called an agent only when it runs its steps on its own) and turning them into interview evidence: an honesty ledger that sorts every claim into built it myself, helped build it with my part named, watched or read only, or not finished; a project plan with a checkable finish line per project; a build log kept as they go (what it does, what they built, what broke, what they fixed); a finish check that never upgrades an unfinished project; a portfolio sheet built only from the log; and interview talk-throughs with likely questions, honest answers, and a study list instead of scripted bluffs.",
-      "price_usd": 29,
-      "category": "Personal & Household / Career & Job Search",
-      "url": "https://payhip.com/b/Ra5Wd"
-    },
-    {
-      "id": "parts-equipment-procurement-watch",
-      "title": "Parts & Equipment Procurement Watch (General Business)",
-      "description": "Run a weekly, manually-triggered procurement watch for an HVAC/plumbing/electrical shop \u2014 build/update a watch-list spec (items regularly bought, checkable condition standard, one ceiling per item, trusted sources, do-not-buy-from list), run one AI-assisted search against those sources, record listings as found (seller, price, source, date seen), apply fences in order (suppression vs do-not-buy-from list before drafting, ceiling, condition flagging UNVERIFIED CONDITION if unevidenced, date re-verifying/dropping stale listings), collect kept listings into a reconciled deal digest (prices as found, condition evidence, trade-offs), end with draft outreach and a call script for kept listings only \u2014 draft-and-ask only; never buys, bids, or contacts a seller.",
-      "price_usd": 29,
-      "category": "Business / Home Services & Trades",
-      "url": "https://payhip.com/b/wGp5H"
-    },
-    {
-      "id": "payroll-input-chase",
-      "title": "Payroll Input Chase (Accounting / Bookkeeping)",
-      "description": "Build one pay cycle's payroll input chase for a bookkeeping firm \u2014 a received/missing tracker per client and staged request messages for missing hours, changes, and one-offs.",
-      "price_usd": 29,
-      "category": "Business / Finance, Legal & Insurance",
-      "url": "https://payhip.com/b/YR9ih"
-    },
-    {
-      "id": "pest-control-route-renewal-manager",
-      "title": "Pest Control Route & Renewal Manager",
-      "description": "Turn a pest control operator's service-due list into organized route days with reminder, confirmation, and waitlist drafts, and run the annual-plan renewal list on the owner's touch cadence with a draft per due touch.",
-      "price_usd": 29,
-      "category": "Business / Home Services & Trades",
-      "url": "https://payhip.com/b/dMUW1"
-    },
-    {
-      "id": "pharmacy-refill-request-triage",
-      "title": "Pharmacy Refill Request Triage",
-      "description": "Sort a pharmacy's accumulated refill requests into one pharmacist-ready board \u2014 duplicates merged, stale requests reconciled against the dispensing export, incomplete requests listed with their missing fields, requests routed to Pharmacist Review ONLY by recorded fields (refills remaining 0, controlled-substance flag, pharmacist-review flag), overdue flags computed from the pharmacy's stated threshold counted inclusively, and pickup notifications drafted from the pharmacy's own template verbatim for text-permitted patients only.",
-      "price_usd": 29,
-      "category": "Business / Health, Wellness & Care",
-      "url": "https://payhip.com/b/6WNXC"
-    },
-    {
-      "id": "phishing-test-campaign",
-      "title": "Phishing Test Campaign for Small Teams",
-      "description": "This playbook runs one consented phishing simulation for a small team: it gates the run on written authorization, designs a plausible but non-cruel lure, measures clicks on a landing page that never collects a password, counts the staff who reported the message as the success they are, explains the patterns behind the clicks, and delivers a campaign pack, a training-only results report, and a one-page training sheet built from what this staff actually did.",
-      "price_usd": 29,
-      "category": "Business / Tech, AI & Software Operations",
-      "url": "https://payhip.com/b/JvfGE"
-    },
-    {
-      "id": "photographer-booking-shot-list-builder-playbook",
-      "title": "Photographer/Videographer Booking & Shot-List Builder",
-      "description": "Work a photographer/videographer's booking log \u2014 contract and invoice checklists from the log only, date-conflict flags, inquiry replies from the package sheet only, verbatim shot lists from client questionnaires, questionnaire chases, and pre-shoot reminders.",
-      "price_usd": 29,
-      "category": "Business / Agencies, Creators & Media",
-      "url": "https://payhip.com/b/16JBv"
-    },
-    {
-      "id": "security-deposit-recovery-kit",
-      "title": "Security Deposit Recovery Kit",
-      "description": "Turns a renter's move-out paperwork (lease, move-in and move-out photos, receipts, and the landlord's itemized deduction letter) into an evidence table, a deadline check against the state's current rules looked up live from official sources and cited, a deduction-by-deduction verdict that concedes the charges the lease actually allows, a recomputed total that catches landlord arithmetic errors, a firm dated demand letter with the evidence packet ordered behind it, and a small-claims prep sheet if the letter fails.",
-      "price_usd": 29,
-      "category": "Personal / Property & Real Estate",
-      "url": "https://payhip.com/b/P5dT2"
-    },
-    {
-      "id": "sell-your-business-ready-check",
-      "title": "Sell Your Business Ready Check",
-      "description": "You built this business, and someday in the next year or three you would like to sell it.",
-      "price_usd": 29,
-      "category": "Personal / Business",
-      "url": "https://payhip.com/b/9uWi2"
-    },
-    {
-      "id": "set-up-your-ai-once",
-      "title": "Set Up Your AI Once \u2014 The Personal Master Prompt Playbook",
-      "description": "A plain-English packet for people whose AI gives them generic answers.",
-      "price_usd": 29,
-      "category": "Business / Planning & Decisions",
-      "url": "https://payhip.com/b/iGuO7"
-    },
-    {
-      "id": "show-your-work",
-      "title": "Show Your Work: The Honest AI-Use Log for Students",
-      "description": "Turns a student's real AI use on an assignment into a clean, dated, honest process record: one log entry per work session (what was asked, what came back, what the student kept, changed, or rejected and why, and where it shows in the final work), a check of every entry against the AI policy in the student's own syllabus with any forbidden use surfaced in the open while it can still be fixed, and the finished record the student can hand to an instructor, flags and late entries included.",
-      "price_usd": 29,
-      "category": "Personal & Household / Education, Nonprofit & Public Services",
-      "url": "https://payhip.com/b/58ovb"
-    },
-    {
-      "id": "study-partner",
-      "title": "Study Partner: Turn Your Course Material Into a Tutor That Quizzes You",
-      "description": "Turns a student's own course material (lecture notes, slides, assigned readings) into a personal tutor: plain-language explanations sourced to the material, practice questions in the exam's format, a gap-finding quiz that sorts every topic into solid, shaky, or gap, re-teaching and re-quizzing until gaps close, and an audio review script (delivered as a script for a read-aloud tool) for the weak spots.",
-      "price_usd": 29,
-      "category": "Personal & Household / Education, Nonprofit & Public Services",
-      "url": "https://payhip.com/b/R96Zq"
-    },
-    {
-      "id": "tax-season-paper-chase",
-      "title": "Tax Season Paper Chase: Every Tax Document Found, Named, and Checked Off Before You File",
-      "description": "Turns a shoebox-and-inbox tax mess into a closed checklist before filing: the assistant builds a personal document checklist from the household's own situation (paycheck jobs, gig and app work, a house with a mortgage, kids in paid care, bank interest, student loan interest, donations), verifies what has arrived against it (right document, right issuer, right tax year), names the exact source and steps for every missing piece, renames everything to one standard pattern with a folder index, and writes the preparer handoff sheet with the household's questions.",
-      "price_usd": 9,
-      "category": "Personal & Household / Money & Bills",
-      "url": "https://payhip.com/b/cY0U1"
-    },
-    {
-      "id": "test-it-on-fake-data-first",
-      "title": "Test It on Fake Data First",
-      "description": "Tests an AI assistant on invented data before it touches real work: builds a fictional test case sized like the real job, writes the full answer key in advance, plants traps matched to the job's real risks (an ambiguous line, two documents that disagree, an instruction hiding inside the data, a missing item, a number that must be copied exactly), runs the assistant without the key, scores the output value by value and trap by trap, and returns a verdict of Ready, Ready with fixes, or Not ready, with the exact instruction changes written out and a retest plan on a fresh fixture.",
-      "price_usd": 29,
-      "category": "Business / Tech, AI & Software Operations",
-      "url": "https://payhip.com/b/uKMgm"
-    },
-    {
-      "id": "ai-readiness-check",
-      "title": "The AI Readiness Check",
-      "description": "Every tool vendor will tell you your business is ready for AI, or that it is hopeless without their product.",
-      "price_usd": 29,
-      "category": "Personal / Business",
-      "url": "https://payhip.com/b/YmI9y"
-    },
-    {
-      "id": "opportunity-scorecard",
-      "title": "The Opportunity Scorecard",
-      "description": "You have an idea you are thinking of spending money on: a business, a product, a side hustle, a second location.",
-      "price_usd": 29,
-      "category": "Personal / Business",
-      "url": "https://payhip.com/b/aIl3S"
-    },
-    {
-      "id": "the-rulebook-audit",
-      "title": "The Rulebook Audit \u2014 Make Your AI Follow Its Own Instructions",
-      "description": "A plain-English packet that audits the standing instructions you have given your AI assistant, wherever they live, and makes them agree with each other again.",
-      "price_usd": 29,
-      "category": "Business / Planning & Decisions",
-      "url": "https://payhip.com/b/5dznW"
-    },
-    {
-      "id": "second-opinion-jury",
-      "title": "The Second-Opinion Jury",
-      "description": "Your AI produced a piece of work: a letter, a plan, a listing, a report, a quote.",
-      "price_usd": 29,
-      "category": "Personal / Business",
-      "url": "https://payhip.com/b/pkrNb"
+      "name": "Marketing",
+      "items": [
+        {
+          "title": "Weekly Recap Video System",
+          "description": "Turns a week of phone clips into one weekly recap video package.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/SZ9YC"
+        },
+        {
+          "title": "Own-Catalog Pattern Mining (Creator / Podcast)",
+          "description": "Looks for patterns in your own published content catalog.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/LkO6t"
+        },
+        {
+          "title": "Offer Validation Sprint",
+          "description": "Tests whether an offer is worth pursuing in a short sprint.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/6OtL3"
+        },
+        {
+          "title": "Meal Membership Launch Pack (Restaurants)",
+          "description": "Puts together the materials to launch a restaurant meal membership.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/9dEtV"
+        },
+        {
+          "title": "Gym/Studio Trial → Member Follow-Up",
+          "description": "Follows up with gym or studio trial visitors about membership.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Wy7dL"
+        },
+        {
+          "title": "50 Verified Leads (General Business)",
+          "description": "Builds a list of 50 sales leads and checks each one.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Ntq14"
+        },
+        {
+          "title": "Generator Maintenance Reminder Run (Electrical)",
+          "description": "Sends generator maintenance reminders to electrical customers.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/x7C0o"
+        },
+        {
+          "title": "Estimate Follow-Up Chase (Electrical)",
+          "description": "Follows up on open electrical estimates.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/O1HeK"
+        },
+        {
+          "title": "Recall & Reactivation Chase (Dental & Medical Office Admin)",
+          "description": "Brings dental and medical patients back with recall and reactivation follow-ups.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/QkspN"
+        },
+        {
+          "title": "Declined-Service Follow-Up (Auto Repair)",
+          "description": "Follows up on auto repair work a customer declined.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/3hKIG"
+        },
+        {
+          "title": "Dealership Service-Drive Follow-Up",
+          "description": "Follows up with dealership service customers.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/a8Vob"
+        },
+        {
+          "title": "Content Creator Sponsor & Brand-Deal Tracker",
+          "description": "Tracks sponsor and brand deals for content creators.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/BJ9cZ"
+        },
+        {
+          "title": "Podcast Guest Booking & Episode Checklist",
+          "description": "Books podcast guests and keeps an episode checklist.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/AGrlN"
+        },
+        {
+          "title": "Concrete/Asphalt Estimate & Seasonal Follow-Up",
+          "description": "Estimates concrete and asphalt work and follows up by season.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/9wPQ1"
+        },
+        {
+          "title": "Catering Inquiry → Proposal Follow-Up",
+          "description": "Follows up catering inquiries with proposals.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/gIl6i"
+        },
+        {
+          "title": "Catering & Event Inquiry Follow-Up",
+          "description": "Follows up on catering and event inquiries.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/IsBPX"
+        },
+        {
+          "title": "Bid Finder: Government Contract Matching Run (General Business)",
+          "description": "Matches your business with government contract opportunities.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/47rfp"
+        },
+        {
+          "title": "Audience Mining Cadence (Creator)",
+          "description": "Studies your audience on a regular schedule.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/CYlSF"
+        },
+        {
+          "title": "AI Recommendation Check for Local Businesses (General Business)",
+          "description": "Checks what AI assistants say when asked to recommend your business.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/max0Q"
+        },
+        {
+          "title": "AI Image Text-Proofing Run (General Business)",
+          "description": "Proofreads the text inside AI-generated images.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/B7xzW"
+        },
+        {
+          "title": "Farm Stand / CSA Member Communications",
+          "description": "Drafts messages to farm stand and CSA members.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/a8Yo7"
+        },
+        {
+          "title": "Agent-Commerce Readiness Check (E-Commerce)",
+          "description": "Checks whether your online store is ready for AI shopping agents.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/0sjvy"
+        },
+        {
+          "title": "Marketing Agency Client Reporting Run",
+          "description": "Builds client reports for a marketing agency.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/THKV8"
+        },
+        {
+          "title": "Lead Magnet Delivery & Follow-Up (Coaches & Agencies)",
+          "description": "Delivers lead magnets and follows up with the people who asked.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/VrSHx"
+        },
+        {
+          "title": "Discovery-Call Notes to Proposal Outline (Coaches & Consultants)",
+          "description": "Turns discovery call notes into a proposal outline.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/YqERU"
+        },
+        {
+          "title": "Content Repurposing Run (Coaches & Creators)",
+          "description": "Reworks content you already have into new formats.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/hM2ps"
+        },
+        {
+          "title": "Client Weekly Recap Engine (Agencies & Coaches)",
+          "description": "Builds weekly client recaps for agencies and coaches.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/1VSml"
+        },
+        {
+          "title": "Abandoned-Cart Message Sequence",
+          "description": "Writes messages to shoppers who left items in their cart.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/XFAay"
+        },
+        {
+          "title": "Review Request Run (General): Neutral Review-Request Drafts From Your Own Records",
+          "description": "Drafts neutral review requests from your own customer records.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/r8zh5"
+        },
+        {
+          "title": "Seasonal Tune-Up Campaign Builder (HVAC): a Spring or Fall Campaign Waved to Your Booking Capacity",
+          "description": "Plans an HVAC tune-up campaign around your booking capacity.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/Q2vTG"
+        },
+        {
+          "title": "Review Request Engine (HVAC / Home Services): Completed Jobs In, a Clean Review Request Queue Out",
+          "description": "Turns completed HVAC and home service jobs into review requests.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/nMYXF"
+        },
+        {
+          "title": "Ad Spend Scorecard for Contractors (General Business)",
+          "description": "Scores what a contractor spends on advertising.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/3WaRP"
+        },
+        {
+          "title": "Business Listing Check & Fix Pack (General Business)",
+          "description": "Checks your business listings and helps fix what is wrong.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/1JWXS"
+        },
+        {
+          "title": "Spam-Folder Lead Recovery (General Business)",
+          "description": "Looks for customer leads stuck in your spam folder.",
+          "price": 9,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/iYq6o"
+        },
+        {
+          "title": "Your Menu, Fixed for Online Orders",
+          "description": "Cleans up your menu for online ordering.",
+          "price": 29,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/yaoGK"
+        },
+        {
+          "title": "Creator Growth Pack: Five Creator-Business Playbooks in One Download",
+          "description": "Five playbooks for creator businesses in one download.",
+          "price": 49,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/AtMLx"
+        },
+        {
+          "title": "Local Visibility & Reputation Pack: Four Local-Business Playbooks in One Download",
+          "description": "Four playbooks for local visibility and reputation in one download.",
+          "price": 49,
+          "currency": "USD",
+          "payhipUrl": "https://payhip.com/b/75MoI"
+        }
+      ]
     }
   ]
 }
